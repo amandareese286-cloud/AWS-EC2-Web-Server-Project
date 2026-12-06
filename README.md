@@ -6,9 +6,9 @@ This project involved deploying, configuring, monitoring, and managing a web ser
 
 The objective was to gain hands-on experience with cloud infrastructure, virtual server configuration, network security, system monitoring, and resource management.
 
-Using an Amazon Linux 2023 EC2 instance, I configured an Apache HTTP web server, established network access through security group rules, monitored instance health, modified compute and storage resources, and tested termination protection.
+Using an Amazon Linux 2023 EC2 instance, I deployed and configured an Apache HTTP Server, established web connectivity through security group rules, monitored instance health, modified compute and storage resources, and tested termination protection.
 
-This project also provided an opportunity to apply troubleshooting and problem-solving skills when resolving a web connectivity issue.
+Throughout the project, I also applied troubleshooting and problem-solving skills to investigate and resolve a web connectivity issue.
 ## Technologies Used
 
 | Technology | Purpose |
