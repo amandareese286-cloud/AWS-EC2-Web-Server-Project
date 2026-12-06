@@ -120,23 +120,23 @@ This project provided practical experience with cloud infrastructure, Linux-base
 The following screenshots provide visual evidence of the EC2 deployment, configuration, monitoring, and testing process.
 
 ### 1. EC2 Instance Deployment
-![EC2 Deployment ](Screenshots\EC2Deployment.png)
+![EC2 Deployment ](Screenshots/EC2Deployment.png)
 
 ### 2. Instance Health Checks
-![ Instance Details IP ](Screenshots\InstanceDetails_IP.png)
+![ Instance Details IP ](Screenshots/InstanceDetails_IP.png)
 
 ### 3. CloudWatch Monitoring
-![ Monitoring Action](Screenshots\MonitoringAction.png)
+![ Monitoring Action](Screenshots/MonitoringAction.png)
 
 ### 4. Security Group Configuration
-![ Security Group Modified ](Screenshots\SecurityGroupModified.png)
+![ Security Group Modified ](Screenshots/SecurityGroupModified.png)
 
 ### 5. Web Server Testing
-![ Web Server ](Screenshots\WebServer.png)
+![ Web Server ](Screenshots/WebServer.png)
 
 ### 6. Termination Protection
-![Failed Termination](Screenshots\FailedTermination.png)
-![Troubleshoot Failure term](Screenshots\TroubleshootFailure_term.png)
+![Failed Termination](Screenshots/FailedTermination.png)
+![Troubleshoot Failure term](Screenshots/TroubleshootFailure_term.png)
 ![ Solutionterminate](Screenshots/Solution_terminate.png)
 ![ Term instance State](Screenshots/Term_instanceState.png)
 
@@ -152,7 +152,7 @@ The following screenshots provide visual evidence of the EC2 deployment, configu
 ![Troubleshoot Error](Screenshots/TroubleshootError.png)
 **Outcome:** Successfully accessed the hosted webpage displaying "Hello From Your Web Server!"
 
-![Web Server ](Screenshots\WebServer.png)
+![Web Server ](Screenshots/WebServer.png)
 **Skills Demonstrated:**
 - Independent troubleshooting
 - Logical problem-solving
