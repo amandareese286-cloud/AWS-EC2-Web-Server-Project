@@ -120,25 +120,25 @@ This project provided practical experience with cloud infrastructure, Linux-base
 The following screenshots provide visual evidence of the EC2 deployment, configuration, monitoring, and testing process.
 
 ### 1. EC2 Instance Deployment
-![EC2 Instance Running](Screenshots\EC2Deployment.png)
+![EC2 Deployment ](Screenshots\EC2Deployment.png)
 
 ### 2. Instance Health Checks
-![EC2 Status Checks](Screenshots\InstanceDetails_IP.png)
+![ Instance Details IP ](Screenshots\InstanceDetails_IP.png)
 
 ### 3. CloudWatch Monitoring
-![CloudWatch Monitoring](Screenshots\MonitoringAction.png)
+![ Monitoring Action](Screenshots\MonitoringAction.png)
 
 ### 4. Security Group Configuration
-![HTTP Security Group Rule](Screenshots\SecurityGroupModified.png)
+![ Security Group Modified ](Screenshots\SecurityGroupModified.png)
 
 ### 5. Web Server Testing
-![Successful Web Server Test](Screenshots\WebServer.png)
+![ Web Server ](Screenshots\WebServer.png)
 
 ### 6. Termination Protection
-![Termination Protection Test](Screenshots\FailedTermination.png)
-![Termination Protection Test](Screenshots\TroubleshootFailure_term.png)
-![Termination Protection Test](Screenshots/Solution_terminate.png)
-![Termination Protection Test](Screenshots/Term_instanceState.png)
+![Failed Termination](Screenshots\FailedTermination.png)
+![Troubleshoot Failure term](Screenshots\TroubleshootFailure_term.png)
+![ Solutionterminate](Screenshots/Solution_terminate.png)
+![ Term instance State](Screenshots/Term_instanceState.png)
 
 ### Troubleshooting and Problem Resolution
 
@@ -149,10 +149,10 @@ The following screenshots provide visual evidence of the EC2 deployment, configu
 
 **Resolution:** I investigated the connection issue and discovered that manually accessing the instance's public IPv4 address using `http://` successfully loaded the webpage, while the AWS "Open address" link did not. The lab configured HTTP access on port 80 but did not configure HTTPS on port 443.
 
-![Troubleshhot Error](Screenshots/TroubleshootError.png)
+![Troubleshoot Error](Screenshots/TroubleshootError.png)
 **Outcome:** Successfully accessed the hosted webpage displaying "Hello From Your Web Server!"
 
-![Successful Web Server Test](Screenshots\WebServer.png)
+![Web Server ](Screenshots\WebServer.png)
 **Skills Demonstrated:**
 - Independent troubleshooting
 - Logical problem-solving
